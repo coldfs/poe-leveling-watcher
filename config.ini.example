@@ -1,0 +1,11 @@
+[server]
+url = https://poe-leveling-2cd97c7ba1e2.herokuapp.com
+uuid = 
+
+[game]
+path = 
+
+[settings]
+setup_completed = false
+auto_detect_path = true
+ask_on_startup = true
